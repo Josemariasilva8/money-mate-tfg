@@ -1,0 +1,14 @@
+services:
+  api:
+    build: ./backend
+    container_name: money-mate-api
+    env_file:
+      - ./backend/.env.example
+    ports:
+      - "8000:8000"
+    volumes:
+      - money_mate_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  money_mate_data:

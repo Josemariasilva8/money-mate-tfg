@@ -1,0 +1,1 @@
+"""MoneyMATE backend package."""

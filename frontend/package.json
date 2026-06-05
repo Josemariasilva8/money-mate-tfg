@@ -1,0 +1,37 @@
+{
+  "name": "money-mate-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "web": "expo start --web",
+    "build:web": "expo export -p web",
+    "android": "expo start --android",
+    "ios": "expo start --ios"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "latest",
+    "@react-native-async-storage/async-storage": "latest",
+    "expo": "latest",
+    "expo-status-bar": "latest",
+    "nativewind": "^4.1.23",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-native": "latest",
+    "react-native-chart-kit": "latest",
+    "react-native-paper": "latest",
+    "react-native-reanimated": "latest",
+    "react-native-safe-area-context": "latest",
+    "react-native-svg": "latest",
+    "react-native-web": "latest"
+  },
+  "devDependencies": {
+    "@babel/core": "latest",
+    "@types/react": "latest",
+    "tailwindcss": "^3.4.17",
+    "typescript": "latest",
+    "babel-preset-expo": "latest",
+    "prettier-plugin-tailwindcss": "^0.5.11"
+  }
+}

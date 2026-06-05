@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "MoneyMATE",
+    "slug": "money-mate-tfg",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"],
+    "scheme": "moneymate",
+    "userInterfaceStyle": "light",
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "extra": {
+      "apiUrl": "http://127.0.0.1:8000/api"
+    }
+  }
+}

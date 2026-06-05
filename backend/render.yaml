@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: money-mate-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./backend/Dockerfile
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ACCESS_TOKEN_EXPIRE_MINUTES
+        value: 120
+      - key: BACKEND_CORS_ORIGINS
+        value: https://PON_AQUI_TU_FRONTEND
